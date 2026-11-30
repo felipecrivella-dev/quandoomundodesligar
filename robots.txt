@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /obrigado/
+Disallow: /aguardando/
+Disallow: /comprar/
+
+Sitemap: https://quandoomundodesligar.com.br/sitemap.xml
